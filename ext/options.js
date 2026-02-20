@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", function ()
     {
         apiKeyInput.value = items.apiKey || "";
         apiEndpointInput.value = items.apiEndpoint || "https://api.sambanova.ai/v1";
-        modelInput.value = items.model || "Qwen2.5-Coder-32B-Instruct";
+        modelInput.value = items.model || "Meta-Llama-3.1-8B-Instruct";
     });
 
     // Save settings on click
